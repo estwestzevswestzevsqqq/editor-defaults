@@ -1,0 +1,63 @@
+version: 1
+entry: .editorconfig
+defaults:
+  charset: utf-8
+  end_of_line: lf
+  insert_final_newline: true
+  trim_trailing_whitespace: true
+  indent_style: space
+  indent_size: 2
+overrides:
+  python:
+    patterns:
+      - '*.py'
+      - '*.pyi'
+    indent_size: 4
+    max_line_length: 88
+  go:
+    patterns:
+      - '*.go'
+    indent_style: tab
+    indent_size: 4
+  rust:
+    patterns:
+      - '*.rs'
+    indent_size: 4
+    max_line_length: 100
+  typescript:
+    patterns:
+      - '*.ts'
+      - '*.tsx'
+      - '*.js'
+      - '*.jsx'
+    indent_size: 2
+    max_line_length: 100
+  shell:
+    patterns:
+      - '*.sh'
+      - '*.bash'
+    indent_size: 2
+    switch_case_indent: true
+  yaml:
+    patterns:
+      - '*.yml'
+      - '*.yaml'
+    indent_size: 2
+  json:
+    patterns:
+      - '*.json'
+    indent_size: 2
+  toml:
+    patterns:
+      - '*.toml'
+    indent_size: 2
+  markdown:
+    patterns:
+      - '*.md'
+    trim_trailing_whitespace: false
+    max_line_length: 100
+  make:
+    patterns:
+      - 'Makefile'
+    indent_style: tab
+    indent_size: 4

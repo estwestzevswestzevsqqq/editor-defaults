@@ -1,0 +1,59 @@
+# Editor defaults for source files.
+# Keep formatting predictable across editors.
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# Python uses four-space blocks.
+[*.{py,pyi}]
+indent_size = 4
+max_line_length = 88
+
+# Go uses tabs for indentation.
+[*.go]
+indent_style = tab
+indent_size = 4
+
+# Rust uses four-space blocks.
+[*.rs]
+indent_size = 4
+max_line_length = 100
+
+# TypeScript and JavaScript use two-space blocks.
+[*.{ts,tsx,js,jsx,mjs,cjs}]
+indent_size = 2
+max_line_length = 100
+
+# Shell scripts use two-space blocks.
+[*.{sh,bash}]
+indent_size = 2
+switch_case_indent = true
+
+# YAML uses two-space blocks.
+[*.{yml,yaml}]
+indent_size = 2
+
+# JSON uses two-space blocks.
+[*.{json,jsonc}]
+indent_size = 2
+
+# TOML uses two-space blocks.
+[*.toml]
+indent_size = 2
+
+# Markdown keeps hard line breaks.
+[*.md]
+trim_trailing_whitespace = false
+max_line_length = 100
+
+# Makefiles require tabs.
+[Makefile]
+indent_style = tab
+indent_size = 4
