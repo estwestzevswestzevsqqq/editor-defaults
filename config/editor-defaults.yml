@@ -61,3 +61,14 @@ overrides:
       - 'Makefile'
     indent_style: tab
     indent_size: 4
+cron_jobs:
+  patterns:
+    - 'crontab'
+    - '*.cron'
+  indent_style: space
+  indent_size: 4
+  trim_trailing_whitespace: true
+  guidance:
+    - 'Use spaces between cron fields.'
+    - 'Keep one job per line.'
+    - 'Do not align columns with tabs.'

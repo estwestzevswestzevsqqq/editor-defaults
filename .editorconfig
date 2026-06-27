@@ -57,3 +57,15 @@ max_line_length = 100
 [Makefile]
 indent_style = tab
 indent_size = 4
+
+# Cron files use spaces between fields.
+[crontab]
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
+
+# Cron files use spaces between fields.
+[*.cron]
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
