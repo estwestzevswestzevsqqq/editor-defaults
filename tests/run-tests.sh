@@ -21,9 +21,13 @@ fi
 
 "$root/scripts/install-editorconfig.sh" --force "$repo" >/dev/null
 cmp -s "$root/.editorconfig" "$repo/.editorconfig"
-backup_count="$(find "$repo" -maxdepth 1 -name '.editorconfig.bak.*' -type f | wc -l | tr -d ' ')"
-if [ "$backup_count" -lt 1 ]; then
+backup_file="$(find "$repo" -maxdepth 1 -name '.editorconfig.bak.*' -type f -print -quit)"
+if [ -z "$backup_file" ]; then
   echo 'expected a backup file' >&2
+  exit 1
+fi
+if ! grep -Fqx '# local change' "$backup_file"; then
+  echo 'backup does not contain the overwritten edit' >&2
   exit 1
 fi
 
